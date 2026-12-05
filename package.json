@@ -1,0 +1,5 @@
+{"name":"aura-music","version":"1.0.0","description":"Aura music","author":"you","main":"electron/main.js",
+"scripts":{"dev":"vite","build":"vite build","server":"node server/server.js","electron":"electron .","dist:pc":"vite build && electron-builder","android":"vite build && cap sync android"},
+"dependencies":{"ws":"^8.18.0"},
+"devDependencies":{"vite":"^5.4.0","electron":"^31.0.0","electron-builder":"^24.13.0","@capacitor/core":"^6.1.0","@capacitor/cli":"^6.1.0","@capacitor/android":"^6.1.0"},
+"build":{"appId":"app.aura.music","files":["dist/**","electron/**"],"directories":{"output":"release"}}}
